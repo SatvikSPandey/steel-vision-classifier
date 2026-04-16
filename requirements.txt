@@ -1,0 +1,9 @@
+torch
+torchvision
+opencv-python-headless
+streamlit
+matplotlib
+seaborn
+scikit-learn
+huggingface-hub
+pillow
